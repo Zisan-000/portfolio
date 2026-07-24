@@ -22,8 +22,8 @@ const projectDetailsData = {
       "A comprehensive full-stack web application designed to connect startups with opportunities. It features robust authentication, seamless payment gateways, and a responsive modern UI.",
     image: "/startup.png",
     techStack: ["Next.js", "HeroUI", "MongoDB", "Stripe", "Better Auth", "JWT"],
-    liveLink: "https://your-startup-forge-link.com",
-    githubLink: "https://github.com/Zisan-000/startup-forge-client",
+    liveLink: "https://startup-client-alpha.vercel.app/",
+    githubLink: "https://github.com/Zisan-000/startup-client",
     challenges:
       "Implementing secure JWT authentication alongside Stripe's payment gateway required careful state management and webhooks integration to ensure transactions were safely recorded in the MongoDB database without race conditions.",
     improvements:
@@ -36,7 +36,7 @@ const projectDetailsData = {
       "A community reporting web platform developed in an agile environment. It empowers users to report civic issues and utilizes a custom logic system to manage reports.",
     image: "/civiceye.png",
     techStack: ["React", "Node.js", "Express", "MongoDB", "Geospatial Data"],
-    liveLink: "https://your-civiceye-link.com",
+    liveLink: "https://project-civiceye.netlify.app/",
     githubLink: "https://github.com/Zisan-000/civiceye-client",
     challenges:
       "Handling complex geospatial data to detect duplicate reports within a specific radius was mathematically challenging. Additionally, designing the 'Trust Score' logic required balancing user engagement with spam prevention.",
@@ -50,7 +50,7 @@ const projectDetailsData = {
       "A full-stack library management system featuring secure user sessions, book tracking, and administrative controls.",
     image: "/library.png",
     techStack: ["React", "Firebase Auth", "Node.js", "MongoDB", "Vercel"],
-    liveLink: "https://your-library-link.com",
+    liveLink: "https://library-7de84.web.app/",
     githubLink: "https://github.com/Zisan-000/library-app-client",
     challenges:
       "Managing dynamic UI states based on user authentication status required deep knowledge of React Hooks. Ensuring seamless deployment across both Firebase and Vercel simultaneously also presented initial configuration hurdles.",
